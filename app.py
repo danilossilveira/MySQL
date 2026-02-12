@@ -7,7 +7,7 @@ try:
     conexao = mysql.connector.connect(
         host="localhost",
         user="root",
-        password="Moises20@",
+        password="",
         database="estudos"
     )
 
@@ -30,4 +30,5 @@ except mysql.connector.Error as erro:
 finally:
     if conexao.is_connected():
         cursor.close()
+
         conexao.close()
