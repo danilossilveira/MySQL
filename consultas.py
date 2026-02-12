@@ -3,7 +3,7 @@ try:
     conexao = mysql.connector.connect(
         host="localhost",
         user="root",
-        password="Moises20@",
+        password="",
         database="estudos"
     )
 
@@ -43,3 +43,4 @@ finally:
     if conexao.is_connected():
         mycursor.close()
         conexao.close()
+
